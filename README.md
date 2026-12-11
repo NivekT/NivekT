@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Kevin. I formerly worked on [PyTorch](https://github.com/pytorch/pytorch) and [TorchData](https://github.com/pytorch/data) at Meta (Facebook) AI. 
-- 🚀 I co-founded a start-up. We are building developer tools for LLMs. Check out [`prompttools`](https://github.com/hegelai/prompttools) and drop us a ⭐.
+- 🚀 I co-founded a start-up. We built developer tools for LLMs.
 - 👀 I’m interested in AI/ML, distributed systems, and economics/finance.
 - 🌱 I care about technological advancements and using them to make positive impacts in the world.
 - 💞️ I’m looking to collaborate on open source projects and volunteering for social causes.
